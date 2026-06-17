@@ -11,7 +11,7 @@ Baidu., Beijing, China
 ---
 
 ### Interests
-* Vison-Language Models
+* Vision-Language Models
 
   Post-Training
 
@@ -19,7 +19,7 @@ Baidu., Beijing, China
 
   Agent Systems
 
-* Computer Vison
+* Computer Vision
 
 * GNN
 
@@ -33,13 +33,7 @@ Baidu., Beijing, China
 
 * 2024.07 -- Present
 
-  Baidu., Beijing, China
-
-* 2019.09 -- 2024.06
-
-  Institute of Automation, Chinese Academy of Sciences, Beijing, China
-
-  University of Chinese Academy of Sciences, Beijing, China
+  Baidu Inc., Beijing, China
 
 ---
 
@@ -51,7 +45,7 @@ Baidu., Beijing, China
 
 ---
 
-### Publication
+### Publications
 
 * RoadSceneBench: A Lightweight Benchmark for Mid-Level Road Scene Understanding; Xiyan Liu, Han Wang, Yuhu Wang, Junjie Cai, Zhe Cao, Jianzhong Yang, Zhen Lu; CVPR, 2026.
 
