@@ -10,6 +10,25 @@ Baidu., Beijing, China
 
 ---
 
+### Interests
+* Vison-Language Models
+
+  Post-Training
+
+  Multi-Modal Reasoning
+
+  Agent Systems
+
+* Computer Vison
+
+* GNN
+
+  Homophilic and Heterophilic Graph Modeling
+
+  Multi-Modal Spatial-Temporal Data Mining
+
+---
+
 ### Experiences
 
 * 2024.07 -- Present
@@ -24,20 +43,6 @@ Baidu., Beijing, China
 
 ---
 
-### Interests
-
-* GNN
-
-* Homophilic and Heterophilic Graph Modeling
-
-* Transportation
-
-* Multi-Modal Spatial-Temporal Data Mining
-
-* Computer Vison
-
----
-
 ### Education
 
 * PhD in NLPR, Fall 2019 - Fall 2024, Institute of Automation, Chinese Academy of Sciences; University of Chinese Academy of Sciences, Beijing, China
@@ -47,6 +52,8 @@ Baidu., Beijing, China
 ---
 
 ### Publication
+
+* RoadSceneBench: A Lightweight Benchmark for Mid-Level Road Scene Understanding; Xiyan Liu, Han Wang, Yuhu Wang, Junjie Cai, Zhe Cao, Jianzhong Yang, Zhen Lu; CVPR, 2026.
 
 * Graph Aggregating-Repelling Network: Do Not Trust All Neighbors in Heterophilic Graphs; Yuhu Wang, Jinyong Wen, Chunxia Zhang, Shiming Xiang; Neural Networks, 2024.
 
