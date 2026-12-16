@@ -13,6 +13,8 @@ Baidu., Beijing, China
 ### Interests
 * Vision-Language Models
 
+  Pre-Training
+
   Post-Training
 
   Multi-Modal Reasoning
